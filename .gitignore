@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# App data / database
+~/.elite_scraper/
+*.duckdb
+*.duckdb.wal
+
+# Logs
+*.log
+scraper.log
+
+# Secrets / credentials
+.env
+*.key
+*.pem
+
+# Playwright
+.playwright/
+
+# Temporary
+*.tmp
+*.temp
